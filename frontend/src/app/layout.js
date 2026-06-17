@@ -4,14 +4,14 @@ import "./globals.css";
 import NextTopLoader from "nextjs-toploader";
 
 export const metadata = {
-  title: "Social Networking Site - Abdul Rehman",
-  description: "Social networking site by Abdul Rehman in NextJs, MERN STACK",
+  title: "Social Networking Site - Archisha",
+  description: "Social networking site by Archisha in NextJs, MERN STACK",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body className="min-h-screen m-0 bg-[#F5F6FA]">
+    <html lang="en" suppressHydrationWarning>
+      <body className="min-h-screen m-0 bg-[#F5F6FA]" suppressHydrationWarning>
         <NextTopLoader
           color="#8b5cf6"
           showSpinner={false}

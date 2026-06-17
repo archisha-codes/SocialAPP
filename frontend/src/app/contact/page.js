@@ -12,40 +12,40 @@ export default function ContactPage() {
   const socialMedia = [
     {
       name: 'LinkedIn',
-      link: 'https://www.linkedin.com/in/rehman-nry',
+      link: 'https://www.linkedin.com/in/archisha-ranjan-945315287/',
       icon: <FaLinkedin className="text-2xl" />,
       description: 'Connect with me professionally and explore my career journey.',
-      username: 'rehman-nry',
+      username: 'archisha-ranjan-945315287',
       color: 'bg-blue-50 text-blue-600 border-blue-200',
       iconBg: 'bg-blue-600',
       hoverColor: 'hover:border-blue-400 hover:shadow-blue-200',
     },
     {
       name: 'GitHub',
-      link: 'https://github.com/rehmanNRY',
+      link: 'https://github.com/archisha-codes',
       icon: <FaGithub className="text-2xl" />,
       description: 'Explore my repositories and coding projects.',
-      username: 'rehmanNRY',
+      username: 'archisha-codes',
       color: 'bg-slate-50 text-slate-800 border-slate-200',
       iconBg: 'bg-slate-800',
       hoverColor: 'hover:border-slate-400 hover:shadow-slate-200',
     },
     {
       name: 'Instagram',
-      link: 'https://www.instagram.com/rehman_nry/',
+      link: 'https://www.instagram.com/the.stellarmuse?igsh=MXNiaGFia2o3bzM1YQ==',
       icon: <FaInstagram className="text-2xl" />,
       description: 'Follow my visual journey and creative moments.',
-      username: 'rehman_nry',
+      username: 'the.stellarmuse',
       color: 'bg-pink-50 text-pink-600 border-pink-200',
       iconBg: 'bg-gradient-to-br from-pink-500 via-red-500 to-yellow-500',
       hoverColor: 'hover:border-pink-400 hover:shadow-pink-200',
     },
     {
       name: 'WhatsApp',
-      link: 'https://wa.link/fcyw8d',
+      link: 'https://wa.me/919931431559',
       icon: <FaWhatsapp className="text-2xl" />,
       description: "Let's chat about projects, ideas, or collaborations!",
-      username: '923014340329',
+      username: '9931431559',
       color: 'bg-green-50 text-green-600 border-green-200',
       iconBg: 'bg-green-500',
       hoverColor: 'hover:border-green-400 hover:shadow-green-200',
@@ -57,7 +57,7 @@ export default function ContactPage() {
       name: 'Send Email',
       description: 'Reach out via email for professional inquiries',
       icon: <FiMail className="text-blue-600 text-2xl" />,
-      action: 'mailto:rehman.contact9@gmail.com',
+      action: 'mailto:archisharanjan11@gmail.com',
       color: 'bg-blue-50 border-blue-200',
       hoverColor: 'hover:border-blue-400 hover:bg-blue-100',
     },
@@ -65,7 +65,7 @@ export default function ContactPage() {
       name: 'Direct Message',
       description: 'Send me a direct message for quick responses',
       icon: <FiMessageSquare className="text-indigo-600 text-2xl" />,
-      action: 'https://wa.link/fcyw8d',
+      action: 'https://wa.me/919931431559',
       color: 'bg-indigo-50 border-indigo-200',
       hoverColor: 'hover:border-indigo-400 hover:bg-indigo-100',
     }
@@ -240,7 +240,7 @@ export default function ContactPage() {
               <motion.a
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                href="https://rehman-nry.netlify.app/"
+                href="https://github.com/archisha-codes"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-bold text-lg rounded-xl shadow-lg hover:bg-blue-700 transition-all duration-300"

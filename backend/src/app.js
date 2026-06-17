@@ -4,8 +4,9 @@ import cookieParser from "cookie-parser"
 
 const app = express();
 
+const origins = process.env.CORS_ORIGIN ? process.env.CORS_ORIGIN.split(",") : [];
 app.use(cors({
-  origin: process.env.CORS_ORIGIN,
+  origin: origins,
   credentials: true
 }))
 
